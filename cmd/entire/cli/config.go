@@ -13,6 +13,7 @@ import (
 	// Import agents to register them
 	_ "github.com/entireio/cli/cmd/entire/cli/agent/claudecode"
 	_ "github.com/entireio/cli/cmd/entire/cli/agent/factoryaidroid"
+	_ "github.com/entireio/cli/cmd/entire/cli/agent/pi"
 )
 
 // Package-level aliases to avoid shadowing the settings package with local variables named "settings".
